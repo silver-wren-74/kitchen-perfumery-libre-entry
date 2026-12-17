@@ -9,7 +9,7 @@ Perfumer's alcohol 8.00 g. Total 10.00 g.
 
 Bright citrus-blackcurrant over lavender, white flowers, then warm musk-vanilla.
 Mix: on a 0.01 g scale, weigh base, heart, then top into a clean glass bottle (lavender once: 0.50 g total). Add alcohol, cap, shake 30 seconds.
-Macerate: dark cupboard 14 days, shake daily week one, rest 2 days.
+Macerate: dark cupboard 14 days, shake daily week one, rest 2 days; decant clear top into a 10 ml spray bottle, leaving sediment behind.
 
 Patch test: one drop on inner elbow; wait 24 hours; do not use if red, itchy or sore.
 """
